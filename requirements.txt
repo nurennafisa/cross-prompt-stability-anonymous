@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+matplotlib
+torch
+surface-distance
+# Optional, only for evaluate.py --model_type medsam:
+# git+https://github.com/facebookresearch/segment-anything.git
